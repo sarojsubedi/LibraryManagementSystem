@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "0xIEFJ27Jhs=",
+  "dgSpecHash": "kdpBvCRRKKE=",
   "success": true,
   "projectFilePath": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Surya Prasad Subedi\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.7\\microsoft.extensions.dependencyinjection.10.0.7.nupkg.sha512",
+    "C:\\Users\\Surya Prasad Subedi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512"
+  ],
   "logs": []
 }

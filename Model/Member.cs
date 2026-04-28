@@ -1,4 +1,6 @@
-public class Member
+using LibraryManagementSystem.Model.Shared;
+
+public class Member: LmsShared
 {
     public int MemberId { get; set;  }
     public string Phone { get; set; }

@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace LibraryManagementSystem.Service
+﻿namespace LibraryManagementSystem.Service.BookService
 {
-    internal class BookService : IBookServices
+    /// <summary>
+    /// 
+    /// </summary>
+    public class BookService : IBookService
     {
-        public void AddBooks(Books books)
+        public void AddBooks(Book books)
         {
             throw new NotImplementedException();
         }
@@ -16,17 +15,17 @@ namespace LibraryManagementSystem.Service
             throw new NotImplementedException();
         }
 
-        public void EditBooks(Books books)
+        public void EditBooks(Book books)
         {
             throw new NotImplementedException();
         }
 
-        public List<Books> SearchBooks(string searchParam)
+        public List<Book> SearchBooks(string searchParam)
         {
             throw new NotImplementedException();
         }
 
-        public List<Books> ViewAllBooks()
+        public List<Book> ViewAllBooks()
         {
             throw new NotImplementedException();
         }

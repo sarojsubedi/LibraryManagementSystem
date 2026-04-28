@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|solutionrelative:model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\mainapplication\\lmsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:mainapplication\\lmsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|solutionrelative:model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\mainapplication\\ilmsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:mainapplication\\ilmsapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|solutionrelative:model\\borrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\service\\reportservice\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:service\\reportservice\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{046C795C-CE85-445F-8838-C5136C4B111C}|LibraryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\service\\bookservice\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:service\\bookservice\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\report\\borrowedreportfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:model\\report\\borrowedreportfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\service\\reportservice\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:service\\reportservice\\ireportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|c:\\users\\surya prasad subedi\\desktop\\new folder\\librarymanagementsystem\\model\\report\\borrowedreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4E7692D-7697-29B1-0BCC-078270F13D10}|LibraryManagementSystem.csproj|solutionrelative:model\\report\\borrowedreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,45 +46,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Borrow.cs",
-              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Borrow.cs",
-              "RelativeDocumentMoniker": "Model\\Borrow.cs",
-              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Borrow.cs",
-              "RelativeToolTip": "Model\\Borrow.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAALAAAAAAAAAA==",
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\ReportService\\ReportService.cs",
+              "RelativeDocumentMoniker": "Service\\ReportService\\ReportService.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\ReportService\\ReportService.cs",
+              "RelativeToolTip": "Service\\ReportService\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T02:56:17.327Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Member.cs",
-              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Member.cs",
-              "RelativeDocumentMoniker": "Model\\Member.cs",
-              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Member.cs",
-              "RelativeToolTip": "Model\\Member.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T02:56:05.094Z",
+              "WhenOpened": "2026-04-28T03:02:13.046Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "ILmsApp.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\MainApplication\\ILmsApp.cs",
+              "RelativeDocumentMoniker": "MainApplication\\ILmsApp.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\MainApplication\\ILmsApp.cs",
+              "RelativeToolTip": "MainApplication\\ILmsApp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:01:06.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LmsApp.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\MainApplication\\LmsApp.cs",
+              "RelativeDocumentMoniker": "MainApplication\\LmsApp.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\MainApplication\\LmsApp.cs",
+              "RelativeToolTip": "MainApplication\\LmsApp.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:57:16.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\BookService\\BookService.cs",
+              "RelativeDocumentMoniker": "Service\\BookService\\BookService.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\BookService\\BookService.cs",
+              "RelativeToolTip": "Service\\BookService\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:37:22.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Book.cs",
               "RelativeDocumentMoniker": "Model\\Book.cs",
               "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Book.cs",
               "RelativeToolTip": "Model\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T02:54:48.427Z",
+              "WhenOpened": "2026-04-28T02:35:50.914Z",
               "EditorCaption": ""
             },
             {
@@ -75,9 +121,48 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-27T02:53:19.146Z",
+              "WhenOpened": "2026-04-28T02:35:16.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BorrowedReportFilter.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Report\\BorrowedReportFilter.cs",
+              "RelativeDocumentMoniker": "Model\\Report\\BorrowedReportFilter.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Report\\BorrowedReportFilter.cs",
+              "RelativeToolTip": "Model\\Report\\BorrowedReportFilter.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:29:29.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BorrowedReport.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Report\\BorrowedReport.cs",
+              "RelativeDocumentMoniker": "Model\\Report\\BorrowedReport.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Model\\Report\\BorrowedReport.cs",
+              "RelativeToolTip": "Model\\Report\\BorrowedReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:09:58.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\ReportService\\IReportService.cs",
+              "RelativeDocumentMoniker": "Service\\ReportService\\IReportService.cs",
+              "ToolTip": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\Service\\ReportService\\IReportService.cs",
+              "RelativeToolTip": "Service\\ReportService\\IReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T02:04:00.548Z",
               "EditorCaption": ""
             }
           ]

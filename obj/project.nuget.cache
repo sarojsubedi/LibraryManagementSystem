@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "kdpBvCRRKKE=",
+  "dgSpecHash": "3FwYKpKdzVY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Surya Prasad Subedi\\Desktop\\New folder\\LibraryManagementSystem\\LibraryManagementSystem.csproj",
+  "projectFilePath": "/home/purplepyrate/RiderProjects/LibraryManagementSystem/LibraryManagementSystem.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Surya Prasad Subedi\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.7\\microsoft.extensions.dependencyinjection.10.0.7.nupkg.sha512",
-    "C:\\Users\\Surya Prasad Subedi\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512"
+    "/home/purplepyrate/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.7/microsoft.extensions.dependencyinjection.10.0.7.nupkg.sha512",
+    "/home/purplepyrate/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.7/microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512"
   ],
   "logs": []
 }

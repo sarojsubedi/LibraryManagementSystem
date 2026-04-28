@@ -6,11 +6,11 @@ namespace LibraryManagementSystem.Model.Report
 {
     public class BorrowedReportFilter
     {
-        public int MemberId
-            public string BookName, 
-            public string FromDate, 
-            public string ToDate, 
-            public string MembershipType
+        public int MemberId;
+        public string BookName;
+        public string FromDate;
+        public string ToDate;
+        public string MembershipType;
 
     }
 }

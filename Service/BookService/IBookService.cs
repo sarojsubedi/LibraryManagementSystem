@@ -4,7 +4,7 @@ using System.Text;
 
 namespace LibraryManagementSystem.Service.BookService
 {
-    internal interface IBookService
+    public interface IBookService
     {
         void AddBooks(Book books);
         void EditBooks(Book books);
